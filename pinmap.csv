@@ -1,0 +1,57 @@
+tsop_pin,fixture_contact,signal,board_evidence,teensy_gpio_or_tie,confidence
+1,PAD1,A15,Triton L16 + green TSOP56 breakout,1,VERIFIED
+2,PAD2,A14,Triton L16 + green TSOP56 breakout,2,VERIFIED
+3,PAD3,A13,Triton L16 + green TSOP56 breakout,3,VERIFIED
+4,PAD4,A12,Triton L16 + green TSOP56 breakout,4,VERIFIED
+5,PAD5,A11,Triton L16 + green TSOP56 breakout,5,VERIFIED
+6,PAD6,A10,Triton L16 + green TSOP56 breakout,6,VERIFIED
+7,PAD7,A9,Triton L16 + green TSOP56 breakout,7,VERIFIED
+8,PAD8,A8,Triton L16 + green TSOP56 breakout,8,VERIFIED
+9,PAD9,NC,Triton L16 open,OPEN,VERIFIED
+10,PAD10,A20,Triton L16 + green TSOP56 breakout,9,VERIFIED
+11,PAD11,NC,Triton L16 open,OPEN,VERIFIED
+12,PAD12,NC,Triton L16 open,OPEN,VERIFIED
+13,PAD13,NC,Triton L16 open,OPEN,VERIFIED
+14,PAD14,NC,Triton L16 open,OPEN,VERIFIED
+15,PAD15,WE#,Triton L16 HIGH via 10k pull-up to 3.3V,TARGET_VCC,VERIFIED
+16,PAD16,WP#,Triton L16 HIGH via 10k pull-up to 3.3V,TARGET_VCC,VERIFIED
+17,PAD17,VPP,Triton L16 logic HIGH 3.3V rail,TARGET_VCC,VERIFIED
+18,PAD18,RES#,Triton L16 HIGH via 10k pull-up to 3.3V,TARGET_VCC,VERIFIED
+19,PAD19,A19,Triton L16 + green TSOP56 breakout,10,VERIFIED
+20,PAD20,A18,Triton L16 + green TSOP56 breakout,11,VERIFIED
+21,PAD21,A17,Triton L16 + green TSOP56 breakout,24,VERIFIED
+22,PAD22,A7,Triton L16 + green TSOP56 breakout,25,VERIFIED
+23,PAD23,A6,Triton L16 + green TSOP56 breakout,26,VERIFIED
+24,PAD24,A5,Triton L16 + green TSOP56 breakout,27,VERIFIED
+25,PAD25,A4,Triton L16 + green TSOP56 breakout,28,VERIFIED
+26,PAD26,A3,Triton L16 + green TSOP56 breakout,29,VERIFIED
+27,PAD27,A2,Triton L16 + green TSOP56 breakout,30,VERIFIED
+28,PAD28,A1,Triton L16 + green TSOP56 breakout,31,VERIFIED
+29,PAD29,A0,Triton L16 + green TSOP56 breakout,33,VERIFIED
+30,PAD30,CE#,Triton L16 + green TSOP56 breakout,34,VERIFIED
+31,PAD31,VCC_31,Bench-verified 2026-12-10 + Xeltek ch30 direct 3.3V required,TARGET_VCC,VERIFIED
+32,PAD32,GND,Triton L16 common GND,GND,VERIFIED
+33,PAD33,OE#,Triton L16 + green TSOP56 breakout,35,VERIFIED
+34,PAD34,NC,Triton L16 open,OPEN,VERIFIED
+35,PAD35,D0,Triton L16 + green TSOP56 breakout,36,VERIFIED
+36,PAD36,D8,Triton L16 + green TSOP56 breakout,37,VERIFIED
+37,PAD37,D1,Triton L16 + green TSOP56 breakout,38,VERIFIED
+38,PAD38,D9,Triton L16 + green TSOP56 breakout,39,VERIFIED
+39,PAD39,D2,Triton L16 + green TSOP56 breakout,40,VERIFIED
+40,PAD40,D10,Triton L16 + green TSOP56 breakout,41,VERIFIED
+41,PAD41,D3,Triton L16 + green TSOP56 breakout,14,VERIFIED
+42,PAD42,D11,Triton L16 + green TSOP56 breakout,15,VERIFIED
+43,PAD43,VCC_43,Bench-verified 2026-12-10 + Xeltek ch42 direct 3.3V required,TARGET_VCC,VERIFIED
+44,PAD44,VCC,Triton L16 3.3V rail,TARGET_VCC,VERIFIED
+45,PAD45,D4,Triton L16 + green TSOP56 breakout,16,VERIFIED
+46,PAD46,D12,Triton L16 + green TSOP56 breakout,17,VERIFIED
+47,PAD47,D5,Triton L16 + green TSOP56 breakout,18,VERIFIED
+48,PAD48,D13,Triton L16 + green TSOP56 breakout,19,VERIFIED
+49,PAD49,D6,Triton L16 + green TSOP56 breakout,20,VERIFIED
+50,PAD50,D14,Triton L16 + green TSOP56 breakout,21,VERIFIED
+51,PAD51,D7,Triton L16 + green TSOP56 breakout,22,VERIFIED
+52,PAD52,D15,Triton L16 + green TSOP56 breakout,23,VERIFIED
+53,PAD53,NC,Triton L16 open,OPEN,VERIFIED
+54,PAD54,GND,Triton L16 common GND,GND,VERIFIED
+55,PAD55,NC,Triton L16 open,OPEN,VERIFIED
+56,PAD56,A16,Triton L16 + green TSOP56 breakout,0,VERIFIED

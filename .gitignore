@@ -1,0 +1,11 @@
+.venv/
+.toolchain/
+__pycache__/
+*.pyc
+build/
+captures/
+*.bin
+*.hex
+*.elf
+*.lst
+.DS_Store

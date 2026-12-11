@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1240" viewBox="0 0 1100 1240">
+<rect width="1100" height="1240" fill="#f8fafc"/>
+<style>text{font-family:Arial,sans-serif}.pin{font-size:22px;font-family:monospace}.small{font-size:17px}</style>
+<text x="55" y="52" font-size="30" font-weight="bold" fill="#0f172a">Sharp LRS1396 — flash-interface pinout</text>
+<text x="55" y="85" class="small" fill="#475569">Triton manufacturer schematics • physical TSOP56 lead numbers • 0.5 mm pitch</text>
+<rect x="390" y="120" width="320" height="900" rx="10" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<circle cx="416" cy="143" r="8" fill="#334155"/>
+<text x="550" y="540" text-anchor="middle" font-size="30" fill="#334155">LRS1396</text>
+<text x="550" y="575" text-anchor="middle" class="small" fill="#475569">Package top view</text>
+<text x="550" y="604" text-anchor="middle" class="small" fill="#475569">with pin 1 at upper left</text>
+<text x="550" y="638" text-anchor="middle" class="small" fill="#475569">Rotate to match the real index.</text>
+<line x1="345" y1="150" x2="390" y2="150" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="157" text-anchor="end" fill="#075985">01  A15</text>
+<line x1="710" y1="150" x2="755" y2="150" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="157" fill="#075985">56  A16</text>
+<line x1="345" y1="181" x2="390" y2="181" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="188" text-anchor="end" fill="#075985">02  A14</text>
+<line x1="710" y1="181" x2="755" y2="181" stroke="#64748b" stroke-width="3"/>
+<text class="pin" x="775" y="188" fill="#64748b">55  Unused*</text>
+<line x1="345" y1="212" x2="390" y2="212" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="219" text-anchor="end" fill="#075985">03  A13</text>
+<line x1="710" y1="212" x2="755" y2="212" stroke="#9a3412" stroke-width="3"/>
+<text class="pin" x="775" y="219" fill="#9a3412">54  GND</text>
+<line x1="345" y1="243" x2="390" y2="243" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="250" text-anchor="end" fill="#075985">04  A12</text>
+<line x1="710" y1="243" x2="755" y2="243" stroke="#64748b" stroke-width="3"/>
+<text class="pin" x="775" y="250" fill="#64748b">53  Unused*</text>
+<line x1="345" y1="274" x2="390" y2="274" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="281" text-anchor="end" fill="#075985">05  A11</text>
+<line x1="710" y1="274" x2="755" y2="274" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="281" fill="#075985">52  D15</text>
+<line x1="345" y1="305" x2="390" y2="305" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="312" text-anchor="end" fill="#075985">06  A10</text>
+<line x1="710" y1="305" x2="755" y2="305" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="312" fill="#075985">51  D7</text>
+<line x1="345" y1="336" x2="390" y2="336" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="343" text-anchor="end" fill="#075985">07  A9</text>
+<line x1="710" y1="336" x2="755" y2="336" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="343" fill="#075985">50  D14</text>
+<line x1="345" y1="367" x2="390" y2="367" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="374" text-anchor="end" fill="#075985">08  A8</text>
+<line x1="710" y1="367" x2="755" y2="367" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="374" fill="#075985">49  D6</text>
+<line x1="345" y1="398" x2="390" y2="398" stroke="#64748b" stroke-width="3"/>
+<text class="pin" x="325" y="405" text-anchor="end" fill="#64748b">09  Unused*</text>
+<line x1="710" y1="398" x2="755" y2="398" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="405" fill="#075985">48  D13</text>
+<line x1="345" y1="429" x2="390" y2="429" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="436" text-anchor="end" fill="#075985">10  A20</text>
+<line x1="710" y1="429" x2="755" y2="429" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="436" fill="#075985">47  D5</text>
+<line x1="345" y1="460" x2="390" y2="460" stroke="#64748b" stroke-width="3"/>
+<text class="pin" x="325" y="467" text-anchor="end" fill="#64748b">11  Unused*</text>
+<line x1="710" y1="460" x2="755" y2="460" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="467" fill="#075985">46  D12</text>
+<line x1="345" y1="491" x2="390" y2="491" stroke="#64748b" stroke-width="3"/>
+<text class="pin" x="325" y="498" text-anchor="end" fill="#64748b">12  Unused*</text>
+<line x1="710" y1="491" x2="755" y2="491" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="498" fill="#075985">45  D4</text>
+<line x1="345" y1="522" x2="390" y2="522" stroke="#64748b" stroke-width="3"/>
+<text class="pin" x="325" y="529" text-anchor="end" fill="#64748b">13  Unused*</text>
+<line x1="710" y1="522" x2="755" y2="522" stroke="#9a3412" stroke-width="3"/>
+<text class="pin" x="775" y="529" fill="#9a3412">44  VCC</text>
+<line x1="345" y1="553" x2="390" y2="553" stroke="#64748b" stroke-width="3"/>
+<text class="pin" x="325" y="560" text-anchor="end" fill="#64748b">14  Unused*</text>
+<line x1="710" y1="553" x2="755" y2="553" stroke="#64748b" stroke-width="3"/>
+<text class="pin" x="775" y="560" fill="#64748b">43  Unused*</text>
+<line x1="345" y1="584" x2="390" y2="584" stroke="#9a3412" stroke-width="3"/>
+<text class="pin" x="325" y="591" text-anchor="end" fill="#9a3412">15  WE#</text>
+<line x1="710" y1="584" x2="755" y2="584" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="591" fill="#075985">42  D11</text>
+<line x1="345" y1="615" x2="390" y2="615" stroke="#9a3412" stroke-width="3"/>
+<text class="pin" x="325" y="622" text-anchor="end" fill="#9a3412">16  WP#</text>
+<line x1="710" y1="615" x2="755" y2="615" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="622" fill="#075985">41  D3</text>
+<line x1="345" y1="646" x2="390" y2="646" stroke="#9a3412" stroke-width="3"/>
+<text class="pin" x="325" y="653" text-anchor="end" fill="#9a3412">17  VPP</text>
+<line x1="710" y1="646" x2="755" y2="646" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="653" fill="#075985">40  D10</text>
+<line x1="345" y1="677" x2="390" y2="677" stroke="#9a3412" stroke-width="3"/>
+<text class="pin" x="325" y="684" text-anchor="end" fill="#9a3412">18  RES#</text>
+<line x1="710" y1="677" x2="755" y2="677" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="684" fill="#075985">39  D2</text>
+<line x1="345" y1="708" x2="390" y2="708" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="715" text-anchor="end" fill="#075985">19  A19</text>
+<line x1="710" y1="708" x2="755" y2="708" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="715" fill="#075985">38  D9</text>
+<line x1="345" y1="739" x2="390" y2="739" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="746" text-anchor="end" fill="#075985">20  A18</text>
+<line x1="710" y1="739" x2="755" y2="739" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="746" fill="#075985">37  D1</text>
+<line x1="345" y1="770" x2="390" y2="770" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="777" text-anchor="end" fill="#075985">21  A17</text>
+<line x1="710" y1="770" x2="755" y2="770" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="777" fill="#075985">36  D8</text>
+<line x1="345" y1="801" x2="390" y2="801" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="808" text-anchor="end" fill="#075985">22  A7</text>
+<line x1="710" y1="801" x2="755" y2="801" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="808" fill="#075985">35  D0</text>
+<line x1="345" y1="832" x2="390" y2="832" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="839" text-anchor="end" fill="#075985">23  A6</text>
+<line x1="710" y1="832" x2="755" y2="832" stroke="#64748b" stroke-width="3"/>
+<text class="pin" x="775" y="839" fill="#64748b">34  Unused*</text>
+<line x1="345" y1="863" x2="390" y2="863" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="870" text-anchor="end" fill="#075985">24  A5</text>
+<line x1="710" y1="863" x2="755" y2="863" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="870" fill="#075985">33  OE#</text>
+<line x1="345" y1="894" x2="390" y2="894" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="901" text-anchor="end" fill="#075985">25  A4</text>
+<line x1="710" y1="894" x2="755" y2="894" stroke="#9a3412" stroke-width="3"/>
+<text class="pin" x="775" y="901" fill="#9a3412">32  GND</text>
+<line x1="345" y1="925" x2="390" y2="925" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="932" text-anchor="end" fill="#075985">26  A3</text>
+<line x1="710" y1="925" x2="755" y2="925" stroke="#64748b" stroke-width="3"/>
+<text class="pin" x="775" y="932" fill="#64748b">31  Unused*</text>
+<line x1="345" y1="956" x2="390" y2="956" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="963" text-anchor="end" fill="#075985">27  A2</text>
+<line x1="710" y1="956" x2="755" y2="956" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="963" fill="#075985">30  CE#</text>
+<line x1="345" y1="987" x2="390" y2="987" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="325" y="994" text-anchor="end" fill="#075985">28  A1</text>
+<line x1="710" y1="987" x2="755" y2="987" stroke="#075985" stroke-width="3"/>
+<text class="pin" x="775" y="994" fill="#075985">29  A0</text>
+<text x="55" y="1075" class="small" fill="#334155">46 connected leads in the exact-chip L16 adapter: 39 GPIO signals + 7 fixed/supply connections.</text>
+<text x="55" y="1107" class="small" fill="#475569">* Unused in that adapter. Pins 13/31/43 have optional links in the second adapter drawing.</text>
+<text x="55" y="1139" class="small" fill="#475569"># = active low. Initial VPP logic HIGH / generator switch OFF; datasheet voltage limits unknown.</text>
+<text x="55" y="1171" class="small" fill="#475569">This is the chip signal map. Your RT adapter header routing is a separate connection map.</text>
+<text x="55" y="1203" class="small" fill="#475569">Sources and hashes: LRS1396_PINOUT.md • recovered 2026-11-06</text>
+</svg>
